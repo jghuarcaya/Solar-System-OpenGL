@@ -1,0 +1,20 @@
+Manifest-Version: 1.0
+Main-Class: projekt.Projekt
+Class-Path: lwjgl.jar lwjgl-glfw.jar lwjgl-opengl.jar lwjgl-javadoc.jar 
+ lwjgl-glfw-javadoc.jar lwjgl-natives-linux.jar lwjgl-natives-macos.jar 
+ lwjgl-opengl-javadoc.jar lwjgl-natives-freebsd.jar lwjgl-natives-window
+ s.jar lwjgl-glfw-natives-linux.jar lwjgl-glfw-natives-macos.jar lwjgl-n
+ atives-linux-arm32.jar lwjgl-natives-linux-arm64.jar lwjgl-natives-maco
+ s-arm64.jar lwjgl-natives-windows-x86.jar lwjgl-glfw-natives-freebsd.ja
+ r lwjgl-glfw-natives-windows.jar lwjgl-opengl-natives-linux.jar lwjgl-o
+ pengl-natives-macos.jar lwjgl-natives-linux-ppc64le.jar lwjgl-natives-l
+ inux-riscv64.jar lwjgl-natives-windows-arm64.jar lwjgl-opengl-natives-f
+ reebsd.jar lwjgl-opengl-natives-windows.jar lwjgl-glfw-natives-linux-ar
+ m32.jar lwjgl-glfw-natives-linux-arm64.jar lwjgl-glfw-natives-macos-arm
+ 64.jar lwjgl-glfw-natives-windows-x86.jar lwjgl-glfw-natives-linux-ppc6
+ 4le.jar lwjgl-glfw-natives-linux-riscv64.jar lwjgl-glfw-natives-windows
+ -arm64.jar lwjgl-opengl-natives-linux-arm32.jar lwjgl-opengl-natives-li
+ nux-arm64.jar lwjgl-opengl-natives-macos-arm64.jar lwjgl-opengl-natives
+ -windows-x86.jar lwjgl-opengl-natives-linux-ppc64le.jar lwjgl-opengl-na
+ tives-linux-riscv64.jar lwjgl-opengl-natives-windows-arm64.jar
+
